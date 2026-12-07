@@ -24,13 +24,13 @@ System with GPU support (for training and inference).
 
 Software:
 
-Python 3.7 or higher
+Python 3.7 or higher 
 
-TensorFlow/Keras for deep learning
+TensorFlow/Keras for deep learning 
 
-OpenCV for image preprocessing
+OpenCV for image preprocessing 
 
-Drone SDK for navigation and image capture
+Drone SDK for navigation and image capture 
 
 Installation
 
